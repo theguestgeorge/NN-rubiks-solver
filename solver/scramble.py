@@ -1,6 +1,6 @@
 import random as rand
-from cube import *
-from model import encode
+from solver.cube import SOLVED_CUBE, invert_move
+from solver.model import encode
 import torch
 
 MOVE_NAMES = ["R", "R'", "R2", 
